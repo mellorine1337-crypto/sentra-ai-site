@@ -1,5 +1,7 @@
 # Публикация сайта Sentra AI
 
+Текущий рабочий адрес: `https://mellorine1337-crypto.github.io/sentra-ai-site/`.
+
 Содержимое этой папки нужно разместить на `https://sentra-ai.app` с такими маршрутами:
 
 - `privacy.html` должен быть доступен также как `/privacy`;
